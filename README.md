@@ -2,7 +2,7 @@
 
 **My PCM 70 started to act up. So I made a 1:1 emulation while it still works.**
 
-Nova70 is a free plugin model of the Lexicon PCM 70 digital effects processor (1985), firmware V2.0. It is not a
+Nova70 is a free plugin model of the PCM 70 digital effects processor (1985), firmware V2.0. It is not a
 reverb "inspired by" the PCM 70: it is one particular unit – mine – rebuilt from its firmware, its schematics and
 measurements, with its flaws and its drifts left in. Every one of them is a switch, so you can also have the
 idealised PCM 70.
@@ -18,12 +18,12 @@ macOS (Apple silicon) and Windows (x64) · [hillsidestudio.io](https://hillsides
 
 The PCM 70 is a small computer with analog circuits around it. Both were emulated.
 
-- **The computer, closely enough for Lexicon's own program ROMs to boot on it.** Two Z80s, the signal processor
+- **The computer, closely enough for the unit's own program ROMs to boot on it.** Two Z80s, the signal processor
   (128 microinstructions per sample, 18-bit arithmetic, 32K delay reach) and the memory, on one timeline from one
   13.000 MHz crystal: 33 854.17 Hz, confirmed on the unit to about 10 ppm.
 - **The analog path, measured on the unit.** Input gain stages and the 9-pole low-pass, the 16-bit converters, the
   output filter, shelf and VCA, and the dry path with its own VCA.
-- **A reference to check against.** In the lab, Lexicon's original V2.0 firmware runs unmodified on the emulated
+- **A reference to check against.** In the lab, the unit's original V2.0 firmware runs unmodified on the emulated
   hardware. That reference is internal; Nova70 itself contains no ROM images. The plugin's native engine was
   checked against it call by call and sample by sample.
 
@@ -111,6 +111,6 @@ Bug reports and impressions are welcome: open an issue here or write to info@hil
 
 Zoltán Szakály · Hillside Studio · *Innovation Over Imitation* · [hillsidestudio.io](https://hillsidestudio.io)
 
-<sub>Lexicon and PCM 70 are trademarks of their owner and are used here only to describe the hardware that was
+<sub>PCM 70 is a trademark of its owner and is used here only to describe the hardware that was
 emulated. Nova70 is an independent project and is not affiliated with, endorsed by or sponsored by the trademark
 owner. All figures are from the project's own test and measurement records.</sub>
