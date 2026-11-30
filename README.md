@@ -1,0 +1,116 @@
+# Nova70
+
+**My PCM 70 started to act up. So I made a 1:1 emulation while it still works.**
+
+Nova70 is a free plugin model of the Lexicon PCM 70 digital effects processor (1985), firmware V2.0. It is not a
+reverb "inspired by" the PCM 70: it is one particular unit – mine – rebuilt from its firmware, its schematics and
+measurements, with its flaws and its drifts left in. Every one of them is a switch, so you can also have the
+idealised PCM 70.
+
+![Nova70: the faceplate, and the strip with presets, FX Editor and the unit model](images/panel_overview.png)
+
+**[Download Nova70 1.0.0](https://github.com/aftec1570/nova70/releases/latest)** · free for non-commercial use ·
+macOS (Apple silicon) and Windows (x64) · [hillsidestudio.io](https://hillsidestudio.io/software/nova70/)
+
+---
+
+## How deep it goes
+
+The PCM 70 is a small computer with analog circuits around it. Both were emulated.
+
+- **The computer, closely enough for Lexicon's own program ROMs to boot on it.** Two Z80s, the signal processor
+  (128 microinstructions per sample, 18-bit arithmetic, 32K delay reach) and the memory, on one timeline from one
+  13.000 MHz crystal: 33 854.17 Hz, confirmed on the unit to about 10 ppm.
+- **The analog path, measured on the unit.** Input gain stages and the 9-pole low-pass, the 16-bit converters, the
+  output filter, shelf and VCA, and the dry path with its own VCA.
+- **A reference to check against.** In the lab, Lexicon's original V2.0 firmware runs unmodified on the emulated
+  hardware. That reference is internal; Nova70 itself contains no ROM images. The plugin's native engine was
+  checked against it call by call and sample by sample.
+
+### Nerdy details I found, and kept
+
+| | |
+|---|---|
+| **−15.99 ppm** | My crystal runs slow: 0.03 cent of pitch. Inaudible. It is in there anyway. |
+| **8 dB down at 14 kHz** | The specification allows 1 dB. A high-frequency cut that is on no schematic. |
+| **The leak** | At 100 % wet, input still reaches the outputs, about 33 dB below the first echo. |
+| **One DAC, both ways** | The same 16-bit chip converts out and sits in the A/D loop. One bit weight is 0.7 LSB off. |
+| **32K, not 64K** | Program 2.0 plays its chords correctly only when the top address bit is ignored. |
+| **11 dB over full scale** | 1 kHz drops 12.63 dB on the unit, 12.51 dB in the emulation. |
+
+**SUPER NERDY STUFF – every flaw is a switch.** Converter noise in three idle states, the right channel's
+8 microsecond lag, the clock offset, the warm-up drift, the leak: switch them off one at a time and hear what each
+one does. All off, it is the idealised unit; all on, it is mine.
+
+<img src="images/nerdy_panel.jpg" alt="The SUPER NERDY STUFF panel" width="440">
+
+## What was compared with what
+
+**My PCM 70** (recorded with test signals) → **the reference** (original firmware on two emulated Z80s) →
+**Nova70** (the plugin you load).
+
+- **−54.9 dB null against my unit** on program 1.2, 1 to 4 kHz. The unit against a second recording of itself:
+  −52.2 dB. Level within 0.5 dB from 100 Hz to 14 kHz on four programs. Phase coherent with the unit: the wet path
+  within 10 microseconds up to 13 kHz, a fraction of a sample.
+- **0 mismatches** in 327 892 handler, 997 034 modulation and 1 065 202 detector calls. 0 differing samples in 66
+  V2.0 and 81 V3 test cases. On its own timing, 42 of 43 V2.0 and 41 of 42 V3 programs stay inside the reference's
+  own run-to-run spread.
+- **The one exception.** The modulation depends on which cycle the processor happens to be in, so it cannot be
+  reproduced bit for bit every time, not even by the unit itself. The algorithm, the frequency response, the decay
+  and everything else can.
+- **Light:** about 4 % of one core at 48 kHz on a MacBook (roughly 25 instances per core), 0.88 MB of memory per
+  instance.
+
+Nova70 is built from the PCM 70 itself: the original V2.0 firmware ran on emulated hardware to make a bit-exact
+reference, the analog path was measured on a real unit, and the plugin's engine was verified against that reference
+call by call and sample by sample. *We believe Nova70 is the most thoroughly verified PCM 70 emulation available.*
+
+**Honest limits.** That last sentence is our opinion; no other emulation was measured. Bit-exact means against the
+reference, not the hardware, which was compared at audio level. MIDI is not emulated. Two programs miss the audible
+rule on one decay-time row each: 0.6 of V2.0 and 0.3 of V3.
+
+## What is in it
+
+- All 43 V2.0 factory programs and the 42 V3 programs (as a second tree), the parameter pages, 50 registers, the soft
+  knob, MIX and BYPASS, the 16-character display and the headroom LEDs.
+- The faceplate editor with HILLSIDE MIX MOD and a 100% WET key; a strip with presets, SAVE AS / DELETE, the FX Editor
+  (every parameter of the running program in one list) and SUPER NERDY STUFF. Resizable from 60 % to 250 %.
+- Stereo in / stereo out, mono in / stereo out, and mono in / mono out (folded, with a warning).
+
+| | |
+|---|---|
+| ![FX Editor](images/fx_editor_overview.jpg) | ![Preset list](images/preset_list.jpg) |
+
+## Download and install
+
+Get the files from **[Releases](https://github.com/aftec1570/nova70/releases/latest)**.
+
+| System | File | Formats |
+|---|---|---|
+| macOS 26 or later, Apple silicon | `Nova70-1.0.0.dmg` (signed and notarized) | VST3, Audio Unit, CLAP, AAX (Pro Tools) |
+| Windows 10 or 11, x64 | `Nova70-1.0.0-Windows-x64.zip` | VST3, CLAP |
+
+- **macOS:** open the DMG, run *Install Nova70.pkg*, accept the licence, choose the formats, then rescan in your host.
+- **Windows:** unzip, run the Setup, accept the licence, choose the formats, then rescan. The installer is not
+  code-signed: if Windows shows "Windows protected your PC", click *More info*, then *Run anyway*.
+- The user manual (PDF) is in both downloads. Hosts list Nova70 under the maker *hillsidestudio.io*.
+
+![Nova70 on Windows](images/win_power_up.png)
+
+## Licence
+
+Free for **non-commercial use** (personal, hobby, educational, non-profit). Using Nova70 in paid work, or in material
+that is sold or monetised, needs a separate licence: ask at info@hillsidestudio.io. No redistribution: to share
+Nova70, link to this page or to hillsidestudio.io. Full text: [LICENSE.txt](LICENSE.txt).
+
+## Feedback
+
+Bug reports and impressions are welcome: open an issue here or write to info@hillsidestudio.io.
+
+---
+
+Zoltán Szakály · Hillside Studio · *Innovation Over Imitation* · [hillsidestudio.io](https://hillsidestudio.io)
+
+<sub>Lexicon and PCM 70 are trademarks of their owner and are used here only to describe the hardware that was
+emulated. Nova70 is an independent project and is not affiliated with, endorsed by or sponsored by the trademark
+owner. All figures are from the project's own test and measurement records.</sub>
