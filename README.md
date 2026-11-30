@@ -10,7 +10,8 @@ idealised PCM 70.
 ![Nova70: the faceplate, and the strip with presets, FX Editor and the unit model](images/panel_overview.png)
 
 **[Download Nova70 1.0.0](https://github.com/aftec1570/nova70/releases/latest)** · free for non-commercial use ·
-macOS (Apple silicon) and Windows (x64) · [hillsidestudio.io](https://hillsidestudio.io/software/nova70/)
+macOS (Apple silicon) and Windows (x64) · [hillsidestudio.io](https://hillsidestudio.io/software/nova70/) ·
+[Support on Ko-fi](https://ko-fi.com/hillsidestudio)
 
 ---
 
@@ -115,6 +116,11 @@ Nova70, link to this page or to hillsidestudio.io. Full text: [LICENSE.txt](LICE
 ## Feedback
 
 Bug reports and impressions are welcome: open an issue here or write to info@hillsidestudio.io.
+
+## Support
+
+Nova70 is free. If it earns a place in your rack, you can buy me a coffee on
+**[Ko-fi](https://ko-fi.com/hillsidestudio)**. It keeps the free plugins coming.
 
 ---
 
