@@ -14,6 +14,17 @@ macOS (Apple silicon) and Windows (x64) · [hillsidestudio.io](https://hillsides
 
 ---
 
+## Light on your CPU and memory
+
+An emulation this deep does not have to be heavy. The engine is native code; no ROMs run at play time.
+
+| | |
+|---|---|
+| **≈ 4 % of one core** | per instance at 48 kHz on a MacBook (Apple silicon): roughly **25 instances per core**. Every program costs the same, within 0.05 percentage points. |
+| **0.88 MB** | of memory per instance at 48 kHz (1.07 MB at 192 kHz). 100 instances fit in one process in about 140 MB. |
+| **0 allocations** | on the audio thread, checked by tests: no surprise spikes. |
+| **Light editor** | redraws only when something changes: about 0.2–0.4 % of a core while open and idle. |
+
 ## How deep it goes
 
 The PCM 70 is a small computer with analog circuits around it. Both were emulated.
@@ -58,8 +69,6 @@ one does. All off, it is the idealised unit; all on, it is mine.
 - **The one exception.** The modulation depends on which cycle the processor happens to be in, so it cannot be
   reproduced bit for bit every time, not even by the unit itself. The algorithm, the frequency response, the decay
   and everything else can.
-- **Light:** about 4 % of one core at 48 kHz on a MacBook (roughly 25 instances per core), 0.88 MB of memory per
-  instance.
 
 Nova70 is built from the PCM 70 itself: the original V2.0 firmware ran on emulated hardware to make a bit-exact
 reference, the analog path was measured on a real unit, and the plugin's engine was verified against that reference
