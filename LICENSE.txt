@@ -1,15 +1,15 @@
-NOVA70 LICENCE (FREE, NON-COMMERCIAL)
+NOVA70 LICENCE (FREE)
 
-Nova70 © 2026 Zoltán Szakály, Hillside Studio (hillsidestudio.io), the "Licensor". Nova70 is free software for non-commercial use. It is licensed, not sold.
+Nova70 © 2026 Zoltán Szakály, Hillside Studio (hillsidestudio.io), the "Licensor". Nova70 is free software, also for commercial audio work. It is licensed, not sold.
 
 1. Free licence
-You may download, install and use Nova70 free of charge, for non-commercial purposes, on computers you own or control.
+You may download, install and use Nova70 free of charge on computers you own or control, including paid and commercial audio work.
 
-2. Non-commercial use only
-Non-commercial means personal, hobby, educational and non-profit use. Using Nova70 in work for which you or anyone else is paid, or in recordings, broadcasts, releases or other material that is sold or monetised, is commercial use and needs a separate written licence from the Licensor: ask at info@hillsidestudio.io.
+2. Commercial audio work is allowed
+You may use Nova70 in work you are paid for (recording, mixing, mastering, sound design, post-production, broadcast) and in recordings, releases and other material that is sold or monetised. The audio you make with Nova70 is yours; no fee, royalty or credit is owed.
 
-3. No redistribution
-You may not share, upload, publish, sell, rent, sublicense or bundle the installer or the plugin, except for a personal backup copy. To share Nova70, link to hillsidestudio.io.
+3. No sale, no commercial reuse without permission
+Nova70 itself may not be sold. You may not sell, rent, sublicense, share, upload, publish or bundle the installer or the plugin, except for a personal backup copy. Without the Licensor's prior written permission, nothing from Nova70 may be used in a commercial product or service: not its code, engine, programs or presets; not its design (faceplate, graphics, user interface, look and layout); not its content (texts, manual, images, screenshots, documentation or embedded data); and not impulse responses, captures or models made from it to reproduce its sound. A commercial product or service is anything that is sold, licensed or otherwise offered for payment. Ask at info@hillsidestudio.io. To share Nova70, link to hillsidestudio.io.
 
 4. No reverse engineering
 You may not reverse engineer, decompile, or extract embedded data from Nova70, except where the law expressly allows it.

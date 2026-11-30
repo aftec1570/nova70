@@ -9,7 +9,7 @@ idealised PCM 70.
 
 ![Nova70: the faceplate, and the strip with presets, FX Editor and the unit model](images/panel_overview.png)
 
-**[Download Nova70 1.0.0](https://github.com/aftec1570/nova70/releases/latest)** · free for non-commercial use ·
+**[Download Nova70 1.0.0](https://github.com/aftec1570/nova70/releases/latest)** · free, also for commercial audio work ·
 macOS (Apple silicon) and Windows (x64) · [hillsidestudio.io](https://hillsidestudio.io/software/nova70/) ·
 [Support on Ko-fi](https://ko-fi.com/hillsidestudio)
 
@@ -109,9 +109,10 @@ Get the files from **[Releases](https://github.com/aftec1570/nova70/releases/lat
 
 ## Licence
 
-Free for **non-commercial use** (personal, hobby, educational, non-profit). Using Nova70 in paid work, or in material
-that is sold or monetised, needs a separate licence: ask at info@hillsidestudio.io. No redistribution: to share
-Nova70, link to this page or to hillsidestudio.io. Full text: [LICENSE.txt](LICENSE.txt).
+Free, **also for paid and commercial audio work**: recording, mixing, mastering, sound design, broadcast, and
+releases that are sold. The audio you make with Nova70 is yours. What is not allowed: selling Nova70, sharing the
+installer (link to this page or to hillsidestudio.io instead), and using any part of Nova70 (its code, design or
+content) in a commercial product without prior written permission: ask at info@hillsidestudio.io. Full text: [LICENSE.txt](LICENSE.txt).
 
 ## Feedback
 
