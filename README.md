@@ -9,8 +9,8 @@ idealised PCM 70.
 
 ![Nova70: the faceplate, and the strip with presets, FX Editor and the unit model](images/panel_overview.png)
 
-**[Download Nova70 1.0.1](https://github.com/aftec1570/nova70/releases/latest)** · free, also for commercial audio work ·
-macOS (Apple silicon) and Windows (x64) · [hillsidestudio.io](https://hillsidestudio.io/software/nova70/) ·
+**[Download Nova70 1.1.0](https://github.com/aftec1570/nova70/releases/latest)** · free, also for commercial audio work ·
+macOS (Apple silicon and Intel, macOS 11+) and Windows (x64) · [hillsidestudio.io](https://hillsidestudio.io/software/nova70/) ·
 [Support on Ko-fi](https://ko-fi.com/hillsidestudio)
 
 ---
@@ -98,8 +98,8 @@ Get the files from **[Releases](https://github.com/aftec1570/nova70/releases/lat
 
 | System | File | Formats |
 |---|---|---|
-| macOS 26 or later, Apple silicon | `Nova70-1.0.1.dmg` (signed and notarized) | VST3, Audio Unit, CLAP, AAX (Pro Tools) |
-| Windows 10 or 11, x64 | `Nova70-1.0.1-Windows-x64.zip` | VST3, CLAP |
+| macOS 11 or later, Apple silicon or Intel | `Nova70-1.1.0.dmg` (signed and notarized) | VST3, Audio Unit, CLAP, AAX (Pro Tools) |
+| Windows 10 or 11, x64 | `Nova70-1.1.0-Windows-x64.zip` | VST3, CLAP |
 
 - **macOS:** open the DMG, run *Install Nova70.pkg*, accept the licence, choose the formats, then rescan in your host.
 - **Windows:** unzip, run the Setup, accept the licence, choose the formats, then rescan. The installer is not
@@ -114,6 +114,17 @@ Free, **also for paid and commercial audio work**: recording, mixing, mastering,
 releases that are sold. The audio you make with Nova70 is yours. What is not allowed: selling Nova70, sharing the
 installer (link to this page or to hillsidestudio.io instead), and using any part of Nova70 (its code, design or
 content) in a commercial product without prior written permission: ask at info@hillsidestudio.io. Full text: [LICENSE.txt](LICENSE.txt).
+
+## What's new in 1.1.0
+
+- **Go mode**: two keys on the strip, GO and PRO, choose how the strip looks. Pro is the strip you know. Go replaces
+  FX EDITOR, SUPER NERDY STUFF and DELETE with **eight quick knobs** for the running program (for a reverb: Decay,
+  Size, Pre-delay, Diffusion and so on), each with a window showing the unit's own value. A knob does what the FX
+  Editor does for the same entry, so the program shows EDITED and STORE or SAVE AS keep the change. The choice is
+  remembered for every instance and session.
+- **Intel Macs and macOS 11+**: Nova70 is now a universal build (Apple silicon and Intel) and runs on macOS 11 or later.
+
+![Go mode: the strip with eight quick knobs for a reverb program](images/go_mode.png)
 
 ## What's new in 1.0.1
 
