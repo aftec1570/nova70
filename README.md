@@ -83,7 +83,8 @@ rule on one decay-time row each: 0.6 of V2.0 and 0.3 of V3.
 
 - All 43 V2.0 factory programs and the 42 V3 programs (as a second tree), the parameter pages, 50 registers, the soft
   knob, MIX and BYPASS, the 16-character display and the headroom LEDs.
-- The faceplate editor with HILLSIDE MIX MOD and a 100% WET key; a strip with presets, SAVE AS / DELETE, the FX Editor
+- The faceplate editor with HILLSIDE MIX MOD, a 100% WET key and a MIX LOCK key (keeps your wet/dry setting when
+  you change programs); a strip with presets, SAVE AS / DELETE, the FX Editor
   (every parameter of the running program in one list) and SUPER NERDY STUFF. Resizable from 60 % to 250 %.
 - Stereo in / stereo out, mono in / stereo out, and mono in / mono out (folded, with a warning).
 
@@ -113,6 +114,17 @@ Free, **also for paid and commercial audio work**: recording, mixing, mastering,
 releases that are sold. The audio you make with Nova70 is yours. What is not allowed: selling Nova70, sharing the
 installer (link to this page or to hillsidestudio.io instead), and using any part of Nova70 (its code, design or
 content) in a commercial product without prior written permission: ask at info@hillsidestudio.io. Full text: [LICENSE.txt](LICENSE.txt).
+
+## What's new in 1.0.1
+
+- **MIX LOCK**: a key next to 100% WET. When it is on, loading a program, preset or register keeps your wet/dry
+  setting instead of the program's own MIX.
+- **Larger, sharper text** on the bottom strip (SAVE AS, FX EDITOR, status line), also on Windows with display scaling.
+- **Update notice**: when a newer version is out, the strip shows a link to the download page. Nova70 asks GitHub at
+  most once a day; only the plugin version (in the User-Agent) and your IP address reach GitHub. Turn it off with
+  *Check for updates* in the SUPER NERDY STUFF panel.
+
+Full notes: [Releases](https://github.com/aftec1570/nova70/releases/latest).
 
 ## Feedback
 
