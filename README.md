@@ -9,7 +9,7 @@ idealised PCM 70.
 
 ![Nova70: the faceplate, and the strip with presets, FX Editor and the unit model](images/panel_overview.png)
 
-**[Download Nova70 1.1.0](https://github.com/aftec1570/nova70/releases/latest)** · free, also for commercial audio work ·
+**[Download Nova70 1.1.1](https://github.com/aftec1570/nova70/releases/latest)** · free, also for commercial audio work ·
 macOS (Apple silicon and Intel, macOS 11+) and Windows (x64) · [hillsidestudio.io](https://hillsidestudio.io/software/nova70/) ·
 [Support on Ko-fi](https://ko-fi.com/hillsidestudio)
 
@@ -85,7 +85,7 @@ rule on one decay-time row each: 0.6 of V2.0 and 0.3 of V3.
   knob, MIX and BYPASS, the 16-character display and the headroom LEDs.
 - The faceplate editor with HILLSIDE MIX MOD, a 100% WET key and a MIX LOCK key (keeps your wet/dry setting when
   you change programs); a strip with presets, SAVE AS / DELETE, the FX Editor
-  (every parameter of the running program in one list) and SUPER NERDY STUFF. Resizable from 60 % to 250 %.
+  (every parameter of the running program in one list) and SUPER NERDY STUFF. Resizable from 60 % to 250 %; the last size is remembered.
 - Stereo in / stereo out, mono in / stereo out, and mono in / mono out (folded, with a warning).
 
 | | |
@@ -98,8 +98,8 @@ Get the files from **[Releases](https://github.com/aftec1570/nova70/releases/lat
 
 | System | File | Formats |
 |---|---|---|
-| macOS 11 or later, Apple silicon or Intel | `Nova70-1.1.0.dmg` (signed and notarized) | VST3, Audio Unit, CLAP, AAX (Pro Tools) |
-| Windows 10 or 11, x64 | `Nova70-1.1.0-Windows-x64.zip` | VST3, CLAP |
+| macOS 11 or later, Apple silicon or Intel | `Nova70-1.1.1.dmg` (signed and notarized) | VST3, Audio Unit, CLAP, AAX (Pro Tools) |
+| Windows 10 or 11, x64 | `Nova70-1.1.1-Windows-x64.zip` | VST3, CLAP |
 
 - **macOS:** open the DMG, run *Install Nova70.pkg*, accept the licence, choose the formats, then rescan in your host.
 - **Windows:** unzip, run the Setup, accept the licence, choose the formats, then rescan. The installer is not
@@ -114,6 +114,12 @@ Free, **also for paid and commercial audio work**: recording, mixing, mastering,
 releases that are sold. The audio you make with Nova70 is yours. What is not allowed: selling Nova70, sharing the
 installer (link to this page or to hillsidestudio.io instead), and using any part of Nova70 (its code, design or
 content) in a commercial product without prior written permission: ask at info@hillsidestudio.io. Full text: [LICENSE.txt](LICENSE.txt).
+
+## What's new in 1.1.1
+
+- **The editor size is remembered**: pick a size from the size menu, drag the corner grip or the host's window edge,
+  and the next Nova70 you insert opens at that size, in any project. On Windows it is kept as a percentage, so it
+  stays right at any display scaling.
 
 ## What's new in 1.1.0
 
