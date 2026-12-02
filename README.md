@@ -7,7 +7,7 @@ reverb "inspired by" the PCM 70: it is one particular unit – mine – rebuilt 
 measurements, with its flaws and its drifts left in. Every one of them is a switch, so you can also have the
 idealised PCM 70.
 
-![Nova70: the faceplate, and the strip with presets, FX Editor and the unit model](images/panel_overview.png)
+![Nova70: the faceplate, and the strip with presets, FX Editor and the unit model](images/panel_pro_112.png)
 
 **[Download Nova70 1.1.2](https://github.com/aftec1570/nova70/releases/latest)** · free, also for commercial audio work ·
 macOS (Apple silicon and Intel, macOS 11+) and Windows (x64) · [hillsidestudio.io](https://hillsidestudio.io/software/nova70/) ·
@@ -54,7 +54,7 @@ The PCM 70 is a small computer with analog circuits around it. Both were emulate
 8 microsecond lag, the clock offset, the warm-up drift, the leak: switch them off one at a time and hear what each
 one does. All off, it is the idealised unit; all on, it is mine.
 
-<img src="images/nerdy_panel.jpg" alt="The SUPER NERDY STUFF panel" width="440">
+<img src="images/nerdy_panel_112.jpg" alt="The SUPER NERDY STUFF panel" width="440">
 
 ## What was compared with what
 
@@ -90,7 +90,7 @@ rule on one decay-time row each: 0.6 of V2.0 and 0.3 of V3.
 
 | | |
 |---|---|
-| ![FX Editor](images/fx_editor_overview.jpg) | ![Preset list](images/preset_list.jpg) |
+| ![FX Editor](images/fx_editor_overview.jpg) | ![Preset list](images/preset_list_112.jpg) |
 
 ## Download and install
 
@@ -134,7 +134,7 @@ content) in a commercial product without prior written permission: ask at info@h
   remembered for every instance and session.
 - **Intel Macs and macOS 11+**: Nova70 is now a universal build (Apple silicon and Intel) and runs on macOS 11 or later.
 
-![Go mode: the strip with eight quick knobs for a reverb program](images/go_mode.png)
+![Go mode: the strip with eight quick knobs for a reverb program](images/panel_go_112.png)
 
 ## What's new in 1.0.1
 
