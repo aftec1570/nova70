@@ -9,7 +9,7 @@ idealised PCM 70.
 
 ![Nova70: the faceplate, and the strip with presets, FX Editor and the unit model](images/panel_pro_logo.png)
 
-**[Download Nova70 1.1.2](https://github.com/aftec1570/nova70/releases/latest)** · free, also for commercial audio work ·
+**[Download Nova70 1.1.3](https://github.com/aftec1570/nova70/releases/latest)** · free, also for commercial audio work ·
 macOS (Apple silicon and Intel, macOS 11+) and Windows (x64) · [hillsidestudio.io](https://hillsidestudio.io/software/nova70/) ·
 [Support on Ko-fi](https://ko-fi.com/hillsidestudio)
 
@@ -98,8 +98,8 @@ Get the files from **[Releases](https://github.com/aftec1570/nova70/releases/lat
 
 | System | File | Formats |
 |---|---|---|
-| macOS 11 or later, Apple silicon or Intel | `Nova70-1.1.2.dmg` (signed and notarized) | VST3, Audio Unit, CLAP, AAX (Pro Tools) |
-| Windows 10 or 11, x64 | `Nova70-1.1.2-Windows-x64.zip` | VST3, CLAP |
+| macOS 11 or later, Apple silicon or Intel | `Nova70-1.1.3.dmg` (signed and notarized) | VST3, Audio Unit, CLAP, AAX (Pro Tools) |
+| Windows 10 or 11, x64 | `Nova70-1.1.3-Windows-x64.zip` | VST3, CLAP |
 
 - **macOS:** open the DMG, run *Install Nova70.pkg*, accept the licence, choose the formats, then rescan in your host.
 - **Windows:** unzip, run the Setup, accept the licence, choose the formats, then rescan. The installer is not
@@ -114,6 +114,11 @@ Free, **also for paid and commercial audio work**: recording, mixing, mastering,
 releases that are sold. The audio you make with Nova70 is yours. What is not allowed: selling Nova70, sharing the
 installer (link to this page or to hillsidestudio.io instead), and using any part of Nova70 (its code, design or
 content) in a commercial product without prior written permission: ask at info@hillsidestudio.io. Full text: [LICENSE.txt](LICENSE.txt).
+
+## What's new in 1.1.3
+
+- **Windows: no more freeze when closing a project.** REAPER could hang at "Unloading" when a project was closed, or Nova70 was removed from a track, after the Nova70 window had been opened.
+- **The Hillside logo on the faceplate**, above "hillsidestudio.io"; a click on it opens the website.
 
 ## What's new in 1.1.2
 
