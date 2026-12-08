@@ -7,9 +7,9 @@ reverb "inspired by" the PCM 70: it is one particular unit – mine – rebuilt 
 measurements, with its flaws and its drifts left in. Every one of them is a switch, so you can also have the
 idealised PCM 70.
 
-![Nova70: the faceplate, and the strip with presets, FX Editor and the unit model](images/panel_pro_logo.png)
+![Nova70: the faceplate, and the strip with presets, FX Editor and the unit model](images/panel_pro_121.jpg)
 
-**[Download Nova70 1.2.0](https://github.com/aftec1570/nova70/releases/latest)** · free, also for commercial audio work ·
+**[Download Nova70 1.2.1](https://github.com/aftec1570/nova70/releases/latest)** · free, also for commercial audio work ·
 macOS (Apple silicon and Intel, macOS 11+) and Windows (x64) · [hillsidestudio.io](https://hillsidestudio.io/software/nova70/) ·
 [Support on Ko-fi](https://ko-fi.com/hillsidestudio)
 
@@ -98,13 +98,14 @@ Get the files from **[Releases](https://github.com/aftec1570/nova70/releases/lat
 
 | System | File | Formats |
 |---|---|---|
-| macOS 11 or later, Apple silicon or Intel | `Nova70-1.2.0.dmg` (signed and notarized) | VST3, Audio Unit, CLAP, AAX (Pro Tools) |
-| Windows 10 or 11, x64 | `Nova70-1.2.0-Windows-x64.zip` | VST3, CLAP |
+| macOS 11 or later, Apple silicon or Intel | `Nova70-1.2.1.dmg` (signed and notarized) | VST3, Audio Unit, CLAP, AAX (Pro Tools) |
+| Windows 10 or 11, x64 | `Nova70-1.2.1-Windows-x64.zip` | VST3, CLAP |
+| macOS 10.15 (Intel), **unsupported** | `Nova70-1.2.1-macOS-10.15-VST3-CLAP-AU.zip` (manual install, not tested by us) | VST3, CLAP, Audio Unit |
 
 - **macOS:** open the DMG, run *Install Nova70.pkg*, accept the licence, choose the formats, then rescan in your host.
 - **Windows:** unzip, run the Setup, accept the licence, choose the formats, then rescan. The installer is not
   code-signed: if Windows shows "Windows protected your PC", click *More info*, then *Run anyway*.
-- The user manual (PDF) is in both downloads. Hosts list Nova70 under the maker *hillsidestudio.io*.
+- The user manual (PDF) is in both downloads. Hosts list Nova70 under the maker *Hillside Studio*.
 
 ![Nova70 on Windows](images/win_power_up.png)
 
@@ -114,6 +115,16 @@ Free, **also for paid and commercial audio work**: recording, mixing, mastering,
 releases that are sold. The audio you make with Nova70 is yours. What is not allowed: selling Nova70, sharing the
 installer (link to this page or to hillsidestudio.io instead), and using any part of Nova70 (its code, design or
 content) in a commercial product without prior written permission: ask at info@hillsidestudio.io. Full text: [LICENSE.txt](LICENSE.txt).
+
+## What's new in 1.2.1
+
+- **TRAY key: close the strip.** A new key on the faceplate, under the HEADROOM LEDs, closes and opens the strip below the faceplate; closed, Nova70 is the faceplate alone. The choice is remembered for new instances. When the strip is closed and an update is out, the TRAY LED blinks amber.
+- **The strip lines up with the faceplate** (thanks to suggestions from the forum): OUTPUT sits under the Mix knob, GO / PRO next to it, the keys under the display and the soft knob.
+- **Fixed:** in Go mode, "Show in FX Editor" could open the next entry instead of the knob's own (for example on 3.0, Diffusion opened Attack).
+- **Hosts list Nova70 under the maker "Hillside Studio"** (was hillsidestudio.io). Existing projects load as before; a host may need a rescan.
+- **macOS 10.15:** the Audio Unit no longer needs macOS 11 functions to load. macOS 11 stays the minimum; for 10.15 there is an unsupported archive for manual install.
+
+![Nova70 with the strip closed (TRAY)](images/tray_closed_121.jpg)
 
 ## What's new in 1.2.0
 
