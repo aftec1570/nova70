@@ -9,7 +9,7 @@ idealised PCM 70.
 
 ![Nova70: the faceplate, and the strip with presets, FX Editor and the unit model](images/panel_pro_121.jpg)
 
-**[Download Nova70 1.2.2](https://github.com/aftec1570/nova70/releases/latest)** · free, also for commercial audio work ·
+**[Download Nova70 1.2.3](https://github.com/aftec1570/nova70/releases/latest)** · free, also for commercial audio work ·
 macOS (Apple silicon and Intel, macOS 11+) and Windows (x64) · [hillsidestudio.io](https://hillsidestudio.io/software/nova70/) ·
 [Support on Ko-fi](https://ko-fi.com/hillsidestudio)
 
@@ -86,7 +86,7 @@ rule on one decay-time row each: 0.6 of V2.0 and 0.3 of V3.
 - The faceplate editor with HILLSIDE MIX MOD, a 100% WET key and a MIX LOCK key (keeps your wet/dry setting when
   you change programs); a strip with presets, SAVE AS / DELETE, the FX Editor
   (every parameter of the running program in one list) and SUPER NERDY STUFF. Resizable from 60 % to 250 %; the last size is remembered.
-- Stereo in / stereo out, mono in / stereo out, and mono in / mono out (folded, with a warning).
+- Stereo in / stereo out, mono in / stereo out, and mono in / mono out (folded, with a warning). Like the unit, Nova70 has one input: a stereo input is summed to mono, (L+R)/2, the dry signal too. To keep a stereo source in stereo, use it on a send or bus at 100 % wet.
 
 | | |
 |---|---|
@@ -98,9 +98,9 @@ Get the files from **[Releases](https://github.com/aftec1570/nova70/releases/lat
 
 | System | File | Formats |
 |---|---|---|
-| macOS 11 or later, Apple silicon or Intel | `Nova70-1.2.2.dmg` (signed and notarized) | VST3, Audio Unit, CLAP, AAX (Pro Tools) |
-| Windows 10 or 11, x64 | `Nova70-1.2.2-Windows-x64.zip` | VST3, CLAP |
-| macOS 10.15 (Intel), **unsupported** | `Nova70-1.2.2-macOS-10.15-VST3-CLAP-AU.zip` (manual install, not tested by us) | VST3, CLAP, Audio Unit |
+| macOS 11 or later, Apple silicon or Intel | `Nova70-1.2.3.dmg` (signed and notarized) | VST3, Audio Unit, CLAP, AAX (Pro Tools) |
+| Windows 10 or 11, x64 | `Nova70-1.2.3-Windows-x64.zip` | VST3, CLAP |
+| macOS 10.15 (Intel), **unsupported** | `Nova70-1.2.3-macOS-10.15-VST3-CLAP-AU.zip` (manual install, not tested by us) | VST3, CLAP, Audio Unit |
 
 - **macOS:** open the DMG, run *Install Nova70.pkg*, accept the licence, choose the formats, then rescan in your host.
 - **Windows:** unzip, run the Setup, accept the licence, choose the formats, then rescan. The installer is not
@@ -115,6 +115,12 @@ Free, **also for paid and commercial audio work**: recording, mixing, mastering,
 releases that are sold. The audio you make with Nova70 is yours. What is not allowed: selling Nova70, sharing the
 installer (link to this page or to hillsidestudio.io instead), and using any part of Nova70 (its code, design or
 content) in a commercial product without prior written permission: ask at info@hillsidestudio.io. Full text: [LICENSE.txt](LICENSE.txt).
+
+## What's new in 1.2.3
+
+- **Fixed:** the red 0 dB HEADROOM LED now stays lit while the input clips, like the other LEDs (before, it only flashed).
+- **Fixed:** with Converter non-linearity off, a negative input overload now clips instead of crackling (the default setting was not affected).
+- **Manual:** the mono input is explained better: a stereo input is summed to mono, the dry signal too; use a send or bus at 100 % wet to keep a stereo source in stereo.
 
 ## What's new in 1.2.2
 
