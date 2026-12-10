@@ -9,7 +9,7 @@ idealised PCM 70.
 
 ![Nova70: the faceplate, and the strip with presets, FX Editor and the unit model](images/panel_pro_121.jpg)
 
-**[Download Nova70 1.2.3](https://github.com/aftec1570/nova70/releases/latest)** · free, also for commercial audio work ·
+**[Download Nova70 1.2.4](https://github.com/aftec1570/nova70/releases/latest)** · free, also for commercial audio work ·
 macOS (Apple silicon and Intel, macOS 11+) and Windows (x64) · [hillsidestudio.io](https://hillsidestudio.io/software/nova70/) ·
 [Support on Ko-fi](https://ko-fi.com/hillsidestudio)
 
@@ -98,9 +98,9 @@ Get the files from **[Releases](https://github.com/aftec1570/nova70/releases/lat
 
 | System | File | Formats |
 |---|---|---|
-| macOS 11 or later, Apple silicon or Intel | `Nova70-1.2.3.dmg` (signed and notarized) | VST3, Audio Unit, CLAP, AAX (Pro Tools) |
-| Windows 10 or 11, x64 | `Nova70-1.2.3-Windows-x64.zip` | VST3, CLAP |
-| macOS 10.15 (Intel), **unsupported** | `Nova70-1.2.3-macOS-10.15-VST3-CLAP-AU.zip` (manual install, not tested by us) | VST3, CLAP, Audio Unit |
+| macOS 11 or later, Apple silicon or Intel | `Nova70-1.2.4.dmg` (signed and notarized) | VST3, Audio Unit, CLAP, AAX (Pro Tools) |
+| Windows 10 or 11, x64 | `Nova70-1.2.4-Windows-x64.zip` | VST3, CLAP |
+| macOS 10.15 (Intel), **unsupported** | `Nova70-1.2.4-macOS-10.15-VST3-CLAP-AU.zip` (manual install, not tested by us) | VST3, CLAP, Audio Unit |
 
 - **macOS:** open the DMG, run *Install Nova70.pkg*, accept the licence, choose the formats, then rescan in your host.
 - **Windows:** unzip, run the Setup, accept the licence, choose the formats, then rescan. The installer is not
@@ -115,6 +115,12 @@ Free, **also for paid and commercial audio work**: recording, mixing, mastering,
 releases that are sold. The audio you make with Nova70 is yours. What is not allowed: selling Nova70, sharing the
 installer (link to this page or to hillsidestudio.io instead), and using any part of Nova70 (its code, design or
 content) in a commercial product without prior written permission: ask at info@hillsidestudio.io. Full text: [LICENSE.txt](LICENSE.txt).
+
+## What's new in 1.2.4
+
+- **Host tempo.** *Tempo sync*: the BPM programs (0.8, 0.9, 1.7, 1.8, 2.4, 2.5) follow the session tempo as their RATE. *Tempo delays*: in the delay programs (for example 1.3 CIRCULAR DLYS) each voice's delay snaps to a beat grid at the session tempo (1/24 to 1/2 beat), keeping the program's rhythmic shape. Both are automatable plugin parameters (29-31), saved with the project, not in presets.
+- **Go mode** has the tempo controls too: tempo readout, SYNC and TMPO DLY keys and the grid window. The FX Editor has a HOST TEMPO group.
+- The new-version notice moved to the blue field under the display and blinks.
 
 ## What's new in 1.2.3
 
